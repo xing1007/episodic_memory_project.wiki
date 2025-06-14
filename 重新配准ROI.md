@@ -15,7 +15,7 @@ template_path = tfapi.get(
 print(template_path)
 ```
 
-### 3）将文件复制到自己的文件路径
+### 3）将模板文件复制到自己的文件路径
 
 ```
 cp ~/.cache/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_T1w.nii.gz \
