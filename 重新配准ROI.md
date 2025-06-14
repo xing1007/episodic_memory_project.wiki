@@ -25,7 +25,7 @@ cp ~/.cache/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_
 ```
 
 ### 4）将掩膜mask重采样到被试使用的标准空间，并保持二值化
-如visual mask：
+visual mask：
 
 ```
 flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/other/visual_cortex_mask.nii.gz \
@@ -34,3 +34,20 @@ flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask
 -applyxfm -usesqform -interp nearestneighbour
 ```
 
+hpc：
+
+```
+flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/hippocampus_mask.nii.gz \
+-ref /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/standard/tpl-MNI152NLin2009cAsym_res-02_desc-brain_T1w.nii.gz \
+-out /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/hippocampus_mask_aligned.nii.gz \
+-applyxfm -usesqform -interp nearestneighbour
+```
+
+phpc：
+
+```
+flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/parahippocampal_mask.nii.gz \
+-ref /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/standard/tpl-MNI152NLin2009cAsym_res-02_desc-brain_T1w.nii.gz \
+-out /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/parahippocampal_mask_aligned.nii.gz \
+-applyxfm -usesqform -interp nearestneighbour
+```
