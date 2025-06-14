@@ -1,4 +1,4 @@
-## 1.重新选择ROI（先前ROI配准到被试空间，产生偏移）
+## 1.获取空间模板，重新选择ROI（先前ROI配准到被试空间，产生偏移）
 ### 1）pip install templateflow（使用 Python 下载，安装 templateflow）
 ### 2）运行/home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/standard.py
 
