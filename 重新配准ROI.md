@@ -24,7 +24,8 @@ cp ~/.cache/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_
    /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/standard/
 ```
 
-### 4）将visual mask重采样到被试使用的标准空间，并保持二值化
+### 4）将掩膜mask重采样到被试使用的标准空间，并保持二值化
+如visual mask：
 
 ```
 flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/other/visual_cortex_mask.nii.gz \
