@@ -30,7 +30,7 @@ visual mask：
 ```
 flirt -in /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/other/visual_cortex_mask.nii.gz \
 -ref /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/standard/tpl-MNI152NLin2009cAsym_res-02_desc-brain_T1w.nii.gz \
--out /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/other/visual_cortex_resampled.nii.gz \
+-out /home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/mask/other/visual_cortex_aligned.nii.gz \
 -applyxfm -usesqform -interp nearestneighbour
 ```
 
