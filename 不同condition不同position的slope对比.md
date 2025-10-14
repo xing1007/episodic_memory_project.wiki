@@ -1,4 +1,16 @@
-## 
+## 不同condition的不同position下RT，正确率的差异
+
+使用代码：/home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/localizer_analysis/correlation_subject.py
+
+结果输出位置：/home/yangmingxia/Desktop/n3/yangmingxia/episode_memory_fmri/data/decoding/result_analysis/analysis_results
+
+正确率的差异：
+
+![accuracy_before_vs_after](https://github.com/user-attachments/assets/8331691d-e065-4945-9abd-e55a98cd2fda)
+
+RT的差异：
+
+![rt_before_vs_after](https://github.com/user-attachments/assets/8fdfb27a-5ba9-414a-bf07-7966a59618b1)
 
 分析before和after下RT的差异：
 
